@@ -1,18 +1,18 @@
 {
   "source": "isis",
-  "updated_at": "2026-12-03T20:29:09+00:00",
+  "updated_at": "2026-12-05T02:21:24+00:00",
   "proposal_calls": [
     {
       "facility": "ISIS Neutron and Muon Source",
       "call_type": "Direct Access",
       "title": "Direct Access",
-      "status": "closed",
-      "deadline_text": "Call closes April 2027",
-      "deadline_date": null,
-      "deadline_time": null,
-      "timezone": null,
+      "status": "open",
+      "deadline_text": "17:00 BST Wednesday 14 April 2027",
+      "deadline_date": "2027-04-14",
+      "deadline_time": "17:00",
+      "timezone": "BST",
       "source_url": "https://isis.stfc.ac.uk/using-isis/academics/how-to-apply/direct-access/",
-      "fetched_at": "2026-12-03T20:29:09+00:00"
+      "fetched_at": "2026-12-05T02:21:24+00:00"
     }
   ]
 }
