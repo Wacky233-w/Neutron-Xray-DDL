@@ -1,18 +1,18 @@
 {
   "source": "chess",
-  "updated_at": "2026-12-08T06:41:53+00:00",
+  "updated_at": "2026-12-09T04:38:10+00:00",
   "proposal_calls": [
     {
       "facility": "CHESS",
       "call_type": "Proposal Deadline",
-      "title": "Proposal Deadline: no open call found",
-      "status": "closed",
-      "deadline_text": null,
-      "deadline_date": null,
+      "title": "2027 Spring Run (2027_2) Proposal Deadline",
+      "status": "open",
+      "deadline_text": "February 17, 2027",
+      "deadline_date": "2027-02-17",
       "deadline_time": null,
       "timezone": null,
       "source_url": "https://www.chess.cornell.edu/users/chess-deadlines",
-      "fetched_at": "2026-12-08T06:41:53+00:00"
+      "fetched_at": "2026-12-09T04:38:10+00:00"
     }
   ]
 }
