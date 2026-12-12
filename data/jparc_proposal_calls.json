@@ -1,6 +1,6 @@
 {
   "source": "jparc",
-  "updated_at": "2026-12-11T10:03:29+00:00",
+  "updated_at": "2026-12-12T10:27:45+00:00",
   "proposal_calls": [
     {
       "facility": "J-PARC MLF",
@@ -12,7 +12,7 @@
       "deadline_time": "17:00",
       "timezone": "Japan Time",
       "source_url": "https://mlfinfo.jp/en/user/proposals/2027A/",
-      "fetched_at": "2026-12-11T10:03:29+00:00"
+      "fetched_at": "2026-12-12T10:27:45+00:00"
     }
   ]
 }
