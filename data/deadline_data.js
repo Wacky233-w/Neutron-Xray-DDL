@@ -1,6 +1,6 @@
 window.PROPOSAL_DEADLINES = {
   "source": "all",
-  "updated_at": "2026-12-27T23:37:46+00:00",
+  "updated_at": "2026-12-29T02:51:48+00:00",
   "scrape_warnings": [
     {
       "facility": "ORNL",
@@ -8,8 +8,17 @@ window.PROPOSAL_DEADLINES = {
       "data_file": "data/ornl_proposal_calls.json",
       "exit_code": 1,
       "used_existing_data": true,
-      "checked_at": "2026-12-27T23:37:05+00:00",
+      "checked_at": "2026-12-29T02:51:37+00:00",
       "message": "Error: Could not find a General User Proposal Call with a deadline sentence."
+    },
+    {
+      "facility": "SPring-8",
+      "script": "scripts/scrape_spring8.py",
+      "data_file": "data/spring8_proposal_calls.json",
+      "exit_code": 1,
+      "used_existing_data": true,
+      "checked_at": "2026-12-29T02:51:38+00:00",
+      "message": "Error: HTTP Error 503: Service Unavailable"
     },
     {
       "facility": "APS",
@@ -17,7 +26,7 @@ window.PROPOSAL_DEADLINES = {
       "data_file": "data/aps_proposal_calls.json",
       "exit_code": 1,
       "used_existing_data": true,
-      "checked_at": "2026-12-27T23:37:11+00:00",
+      "checked_at": "2026-12-29T02:51:43+00:00",
       "message": "Warning: could not update APS data; keeping existing data/aps_proposal_calls.json."
     }
   ],
@@ -32,7 +41,7 @@ window.PROPOSAL_DEADLINES = {
       "deadline_time": null,
       "timezone": null,
       "source_url": "https://www.ansto.gov.au/facilities/australian-centre-for-neutron-scattering/call-for-proposals",
-      "fetched_at": "2026-12-27T23:37:09+00:00"
+      "fetched_at": "2026-12-29T02:51:40+00:00"
     },
     {
       "facility": "ORNL Neutron Sciences",
@@ -68,7 +77,7 @@ window.PROPOSAL_DEADLINES = {
       "deadline_time": "17:00",
       "timezone": "Japan Time",
       "source_url": "https://mlfinfo.jp/en/user/proposals/2027A/",
-      "fetched_at": "2026-12-27T23:37:10+00:00"
+      "fetched_at": "2026-12-29T02:51:42+00:00"
     },
     {
       "facility": "PSI SINQ",
@@ -80,7 +89,7 @@ window.PROPOSAL_DEADLINES = {
       "deadline_time": null,
       "timezone": null,
       "source_url": "https://www.psi.ch/en/sinq/call-for-proposals",
-      "fetched_at": "2026-12-27T23:37:11+00:00"
+      "fetched_at": "2026-12-29T02:51:43+00:00"
     },
     {
       "facility": "NSLS-II",
@@ -92,7 +101,7 @@ window.PROPOSAL_DEADLINES = {
       "deadline_time": "11:59",
       "timezone": null,
       "source_url": "https://www.bnl.gov/nsls2/",
-      "fetched_at": "2026-12-27T23:37:12+00:00"
+      "fetched_at": "2026-12-29T02:51:44+00:00"
     },
     {
       "facility": "CHESS",
@@ -104,7 +113,7 @@ window.PROPOSAL_DEADLINES = {
       "deadline_time": null,
       "timezone": null,
       "source_url": "https://www.chess.cornell.edu/users/chess-deadlines",
-      "fetched_at": "2026-12-27T23:37:46+00:00"
+      "fetched_at": "2026-12-29T02:51:48+00:00"
     },
     {
       "facility": "ISIS Neutron and Muon Source",
@@ -116,7 +125,7 @@ window.PROPOSAL_DEADLINES = {
       "deadline_time": "17:00",
       "timezone": "BST",
       "source_url": "https://isis.stfc.ac.uk/using-isis/academics/how-to-apply/direct-access/",
-      "fetched_at": "2026-12-27T23:37:46+00:00"
+      "fetched_at": "2026-12-29T02:51:48+00:00"
     },
     {
       "facility": "SPring-8",
@@ -147,12 +156,12 @@ window.PROPOSAL_DEADLINES = {
       "call_type": "Regular Proposals",
       "title": "Regular Proposals: no open call found",
       "status": "closed",
-      "deadline_text": "Regular Proposals are currently closed.",
+      "deadline_text": "At present, regular proposal submission is closed .",
       "deadline_date": null,
       "deadline_time": null,
       "timezone": null,
       "source_url": "https://photon-science.desy.de/users_area/calls__deadlines/index_eng.html",
-      "fetched_at": "2026-12-27T23:37:42+00:00"
+      "fetched_at": "2026-12-29T02:51:45+00:00"
     }
   ]
 };
